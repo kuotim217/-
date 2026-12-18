@@ -1,0 +1,8 @@
+{
+  "name": "tactical-90",
+  "productName": "神域征途",
+  "version": "1.0.0",
+  "author": "Game creator",
+  "description": "神域征途 — 回合制策略戰棋（TACTICAL 90）",
+  "main": "platform/electron/main.cjs"
+}
