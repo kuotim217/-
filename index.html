@@ -1,3 +1,28 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data: wss:; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'"><title>Game</title><style>html,body{background:#000;width:100%;height:100%;margin:0;overflow:hidden}canvas{width:100%;height:100%;display:block}#failure{z-index:100;color:#fff;white-space:pre-wrap;background:#000000f0;padding:25px;font:20px sans-serif;display:none;position:fixed;inset:20%}#boot{z-index:90;color:#fff;background:#000;flex-direction:column;justify-content:center;align-items:center;gap:18px;font:16px sans-serif;transition:opacity .4s;display:flex;position:fixed;inset:0}#boot.done{opacity:0;pointer-events:none}#boot-title{letter-spacing:.08em;font-size:34px}#boot-bar{background:#fff2;width:min(320px,60vw);height:3px}#boot-fill{background:currentColor;width:4%;height:100%;transition:width .2s;display:block}#boot-text{opacity:.7;min-height:1.4em}</style>  <script type="module" crossorigin src="./assets/index-IMEkhppL.js"></script>
-</head><body><div id="boot"><div id="boot-title"></div><div id="boot-bar"><i id="boot-fill"></i></div><div id="boot-text"></div></div><div id="failure" role="alert"></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Game</title>
+  <style>
+    html,body{background:#000;width:100%;height:100%;margin:0;overflow:hidden}
+    canvas{width:100%;height:100%;display:block}
+    #failure{z-index:100;color:#fff;white-space:pre-wrap;background:#000000f0;padding:25px;font:20px sans-serif;display:none;position:fixed;inset:20%}
+    #boot{z-index:90;color:#fff;background:#000;flex-direction:column;justify-content:center;align-items:center;gap:18px;font:16px sans-serif;transition:opacity .4s;display:flex;position:fixed;inset:0}
+    #boot.done{opacity:0;pointer-events:none}
+    #boot-title{letter-spacing:.08em;font-size:34px}
+    #boot-bar{background:#fff2;width:min(320px,60vw);height:3px}
+    #boot-fill{background:currentColor;width:4%;height:100%;transition:width .2s;display:block}
+    #boot-text{opacity:.7;min-height:1.4em}
+  </style>
+  <script type="module" crossorigin src="./assets/index-IMEkhppL.js"></script>
+</head>
+<body>
+  <div id="boot">
+    <div id="boot-title"></div>
+    <div id="boot-bar"><i id="boot-fill"></i></div>
+    <div id="boot-text"></div>
+  </div>
+  <div id="failure" role="alert"></div>
+</body>
+</html>
